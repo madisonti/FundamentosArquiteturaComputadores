@@ -62,11 +62,12 @@ O resultado binário de 16 bits foi aplicado nas entradas (1 a 16) do circuito l
 _(As 4 saídas devem ser preenchidas aqui após a análise do circuito)._
 
 <img width="577" height="199" alt="Image" src="https://github.com/user-attachments/assets/cf31a6ac-77ca-4250-8601-e87dfda83228" />
-
+ <br>
 <img width="473" height="177" alt="Image" src="https://github.com/user-attachments/assets/78300205-f09e-4660-a2cc-2534ab200340" />
-
+    </br>
+    <br>
 <img width="512" height="180" alt="Image" src="https://github.com/user-attachments/assets/8184f3dc-5b53-4473-9ca4-0e048f8f049d" />
-
+         </br>
 
 <img width="517" height="195" alt="Image" src="https://github.com/user-attachments/assets/fde79fd2-fe98-4449-a8e2-44602fa9dba7" />
 
